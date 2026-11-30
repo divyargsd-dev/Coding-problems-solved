@@ -14,8 +14,8 @@ How each solution is written
 Every file starts with a short comment that has the problem, my approach, time complexity and space complexity.
 File names follow this format: 001-problem-name.language used
 
-Language
+Language:
 Java,C
 
-Goal
+Goal:
 Solve a little every day and be placement ready by 2029.
