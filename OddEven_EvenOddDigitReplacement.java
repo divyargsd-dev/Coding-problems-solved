@@ -1,4 +1,5 @@
-//The program must accept an integer N as the input. The program must replace all odd digits with even digits and all even digits with odd digits in their original order. Finally, the program must print the modified number as the output.
+//The program must accept an integer N as the input. The program must replace all odd digits with even digits and all even digits with odd digits in their original order.
+//Finally, the program must print the modified number as the output.
 
 import java.util.Scanner;
 public class OddEven_EvenOddDigitReplacement{
