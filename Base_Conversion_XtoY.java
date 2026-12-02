@@ -1,4 +1,9 @@
-
+//Convert a given number N from base X to base Y and print the converted value.
+// Algo
+// 1. Accept N, X and Y as input.
+// 2.Convert N from base X to its decimal representation.
+// 3. Convert the decimal value into base Y.
+// 4. Print the final converted value.
 import java.util.Scanner;
 
 public class Base_Conversion_XtoY {
